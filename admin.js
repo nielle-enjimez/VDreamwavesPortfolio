@@ -6,7 +6,7 @@
    1) Paste your two Supabase values below.  2) Upload this file next to index.html.
    3) Add ONE line before </body> in index.html:   <script src="admin.js"></script>
    ============================================================================ */
-var VDA_SUPABASE_URL = "https://mondczviigwuauuyivnc.supabase.co/rest/v1/";        // looks like https://abcdxyz.supabase.co
+var VDA_SUPABASE_URL = "https://mondczviigwuauuyivnc.supabase.co";        // looks like https://abcdxyz.supabase.co
 var VDA_SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1vbmRjenZpaWd3dWF1dXlpdm5jIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU5NDYzNjEsImV4cCI6MjExMTUyMjM2MX0.QMI86DLPP1VEj4siXkFsKJIwDKcX9tXca-1QzMg5NPg";    // long text starting with eyJ...  (NEVER the service_role key)
 
 (function () {
